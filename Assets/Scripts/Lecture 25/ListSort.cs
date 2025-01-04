@@ -37,6 +37,8 @@ namespace Lecture25
             cList2.data[19] = "Walnut";
             cList2.data[20] = "Pomegranate";
 
+            Debug.Log(cList2.data[UnityEngine.Random.Range(0, 21)]);
+
             //    print ("Subhi".CompareTo("Khader"));
 
             // print(string.Join(", ", cList.data));
